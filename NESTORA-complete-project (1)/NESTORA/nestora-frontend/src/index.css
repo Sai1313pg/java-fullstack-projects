@@ -1,0 +1,2 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:#fbfaf7;color:#292923;font-family:'DM Sans',Arial,sans-serif}#root{width:100%;min-height:100vh;margin:0}button,input,select,textarea{font:inherit}img{max-width:100%}button{touch-action:manipulation}
